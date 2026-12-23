@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href='http://fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,400italic,500,500italic,700,700italic,900italic,900' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="/assets/css/missions.css">
+ <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const userAgent = navigator.userAgent.toLowerCase();
+      const body = document.querySelector('body');
+      const header = document.querySelector('header');
+      const nav = document.querySelector('nav');
+      const navToggle = document.querySelector('.nav-toggle');
+      const mobileNavLogo = document.querySelector('.mobile-nav-logo');
+      const navToggleLabel = document.querySelector('.nav-toggle-label');
+      const mobileBanner = document.querySelector('.mobile-banner');
+      const spacer = document.querySelector('.spacer');
+
+
+      if (userAgent.includes('android') ||
+          userAgent.includes('webos') ||
+          userAgent.includes('iphone') ||
+          userAgent.includes('ipad') ||
+          userAgent.includes('ipod') ||
+          userAgent.includes('blackberry') ||
+          userAgent.includes('iemobile') ||
+          userAgent.includes('opera mini')) {
+
+        header.classList.add('mobile');
+        body.classList.add('mobile');
+        nav.classList.add('mobile');
+        mobileNavLogo.classList.add('mobile');
+        navToggleLabel.classList.add('mobile');
+        navToggle.classList.add('mobile');
+        mobileBanner.classList.add('mobile');
+        spacer.classList.add('mobile');
+
+
+      } else {
+        header.classList.add('desktop');
+        body.classList.add('desktop');
+        nav.classList.add('desktop');
+        mobileNavLogo.classList.add('desktop');
+        navToggleLabel.classList.add('desktop');
+        navToggle.classList.add('desktop');
+        mobileBanner.classList.add('desktop');
+        spacer.classList.add('desktop');
+
+      }
+    });
+  </script>
+    <title>Greater Bethlehem Temple Church</title>
+</head>
+<body>
+    <header>
+        <div class="menu">
+            <a href="/" class="mobile-nav-logo-container"><img src="/assets/images/white_logo.png" class="mobile-nav-logo"></a>
+            <a href="/" class="nav-logo-container"><img src="/assets/images/header logo2.png" class="nav-logo"></a>
+
+            <input type = "checkbox" id = "nav-toggle" class = "nav-toggle">
+            <nav>
+                <ul>
+                    <li><a href="/watch">Watch</a></li>
+                    <li><a href="/give">Give</a></li>
+                    <li><a href="/connect">Connect</a></li>
+                    <li><a href="/events">Events</a></li>
+                    <li><a href="/about-us">About US</a></li>
+                </ul>
+            </nav>
+            <label for = "nav-toggle" class = "nav-toggle-label">
+            <span></span>
+            </label>
+        </div>
+    </header>
+
+
+
+
+
+    <div class="banner">
+        <img src="/assets/images/connect.jpg" class="event-img">
+        <div class="banner-h-container">
+            <h2>Ministries</h2>
+        </div>
+        <div class="banner-msg">
+            <p>Greater Bethlehem Temple Church actively seeks to become a resource to the community by demonstrating the
+                love of Jesus Christ to the world. We would love to welcome you to our family, or simply connect with a
+                phone call to check in on you. Get to know us through dozens of distinct ministries aimed at pointing
+                souls to Christ.
+            </p>
+        </div>
+    </div>
+    <div class="mobile-banner">
+        <div class="mobile-banner-h-container">
+            <h2>Ministries</h2>
+        </div>
+        <img src="/assets/images/connect.jpg" class="mobile-offering-img">
+    </div>
+            <div class="spacer"></div>
+
+    <div class="buffer"></div>
+
+
+
+                <div class="ministries-h2"><h2>Missions</h2></div>
+                <hr class="ministries-divider">
+
+    <div class="our-impact">
+
+        <div class="impact-img">
+            <img src="/assets/images/missions.png">
+            <div class="impact-content">
+
+
+                <h3>Our Impact</h3>
+    <!--        <hr class="heading-divider">-->
+
+                <p>
+                    Through Missions, we are passionate about extending love, support, and hope to people around the
+                    world! If you have a heart for global outreach and making a positive impact, we invite you to join
+                    us on this transformative journey. Our Missions Ministry is dedicated to serving communities in
+                    need, spreading the message of God's love, and providing practical support to those facing
+                    challenging circumstances. Through partnerships with local organizations and mission trips, we offer
+                    opportunities for you to get involved in meaningful projects and experiences that will broaden your
+                    perspective and deepen your faith. Together, we can be a beacon of light, bringing hope to the
+                    marginalized, serving the vulnerable, and sharing God's love in tangible ways. Join us in this
+                    remarkable adventure of serving others and discover the joy of making a difference in the world.
+
+
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="buffer2"></div>
+
+
+    <div class="connect">
+        <div class="connect-back">
+            <div class="highlights-container">
+                <div class="grid-backdrop">
+
+            <div class="grid">
+                <div>
+                    <div class="image">
+                        <img src="/assets/images/minnie.png" class="image__img">
+                        <div class="image__overlay image__overlay--primary">
+                        <div class="image__title">Missions</div>
+                        <div class="image__description">
+                            Sis. Minnie Huff, Director
+                        </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="more-grid-backdrop">
+
+            </div>
+        </div>
+        </div>
+
+            <div class="connect-content">
+                <h3>Get Connected</h3>
+                <p>
+                    Ready to make a global impact? Join our Missions Ministry and be a part of bringing hope, healing,
+                    and transformation to communities in need. Get connected today and discover how you can make a
+                    difference through service, support, and cross-cultural experiences. Together, let's change lives
+                    and leave a lasting legacy of love.<br><br>
+                    Email <a href="mailto:missions@gbtchurch.org">missions@gbtchurch.org</a> to make a difference.
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+      <div class="footer-container">
+    <div class="column">
+      <h4>SERVICE TIMES</h4>
+      <p>Worship Service • Sundays @ 11am & 6pm<br><br>
+        Corporate Prayer • Mondays @ 7pm<br><br>
+    Bible Study • Wednesdays @ 12pm & 7pm<br><br>
+          Youth Service • Fridays @ 7:30 pm<br><br></p>
+    </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-links">
+                <a href="/" class="footer-logo-container"><img src="/assets/images/white_logo.png" class="footer-logo"></a>
+            <div class="socials">
+                <a href="https://www.facebook.com/GBTchurch"
+                   class="footer-logo-container"><img src="/assets/images/fb.webp" class="social-logo"></a>
+
+                <a href="https://twitter.com/GBTnews"
+                   class="footer-logo-container"><img src="/assets/images/twitter.webp" class="social-logo"></a>
+
+                <a href="https://www.youtube.com/@GBTnews"
+                   class="footer-logo-container"><img src="/assets/images/yt.webp" class="social-logo"></a>
+                <a href="/" class="footer-logo-container"><img src="/assets/images/insta.webp" class="social-logo"></a>
+            </div>
+            <p>© 2023 Greater Bethlehem Temple</p>
+        </div>
+
+        <div class="footer-divider"></div>
+
+
+    <div class="column">
+      <h4>ADDRESS</h4>
+<p>1505 Robinson Street<br><br>Jackson, MS 39203<br><br>
+      601-354-2599 (Office)<br><br><a href=mailto:"news@gbtchurch.org" style="color:var(--burgundy);">news@gbtchurch.org</a><br>
+      <br>Login to your<a href="https://gbtchurch.shelbynextchms.com/"target="_blank" rel="noopener noreferrer" style="color:var(--burgundy);"> Shelby Membership</a></p>
+    </div>
+    <div class="footer-links-mobile">
+                <a href="/" class="footer-logo-container"><img src="/assets/images/logo.png" class="footer-logo"></a>
+            <div class="socials">
+                <a href="https://www.facebook.com/GBTchurch"
+                   class="footer-logo-container"><img src="/assets/images/fb.webp" class="social-logo"></a>
+
+                <a href="https://twitter.com/GBTnews"
+                   class="footer-logo-container"><img src="/assets/images/twitter.webp" class="social-logo"></a>
+
+                <a href="https://www.youtube.com/@GBTnews"
+                   class="footer-logo-container"><img src="/assets/images/yt.webp" class="social-logo"></a>
+                <a href="/" class="footer-logo-container"><img src="/assets/images/insta.webp" class="social-logo"></a>
+            </div>
+            <p>© 2023 Greater Bethlehem Temple</p>
+    </div>
+  </div>
+
+</body>
+</html>
